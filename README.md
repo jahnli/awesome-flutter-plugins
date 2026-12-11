@@ -539,6 +539,7 @@
 | [local_hero_transform](https://pub.dev/packages/local_hero_transform) | 使用 local hero 动画简化了网格视图和列表视图中项目之间的无缝过渡                    | 2025-06-26 | 196   |
 | [flutter_ticker](https://pub.dev/packages/flutter_ticker)             | 一个上下滚动变化文本的 Flutter 动画组件                                             | 2025-09-05 | 4     |
 | [motor](https://pub.dev/packages/motor)                               | Flutter 的统一运动系统，在一个 API 下同时支持基于物理的弹簧动画和基于时长的曲线动画 | 2025-12-02 | 234   |
+| [ssplayer_flutter](https://pub.dev/packages/ssplayer_flutter)         | 播放 SpriteStudio 动画。SpriteStudio 是为插画添加骨骼、网格变形和特效的 2D 动画工具 | 2026-12-02 | 0     |
 
 > ### <a id="图表">图表</a>
 
